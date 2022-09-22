@@ -1,18 +1,23 @@
-Welcome to the iCoder wiki!
+## Installation instructions
 
-[畫板]()
+#### [docker command](/wiki/%E9%83%A8%E5%B1%AC%E6%AD%A5%E9%A9%9F)
 
-[編輯器]()
+- Getting start
 
-[web console]()
+```
+$ bundle install
+$ yarn install
+$ rails db:migrate
+$ ./bin/dev
+```
 
-[題庫]()
+- Ruby version
 
-[面試邀請]()
+```
+ruby '3.1.2'
+gem 'rails', '~> 6.1.7'
+```
 
-[成員邀請]()
+- System dependencies
 
-[金流]()
-
-[2nd milestone](https://hackmd.io/GZQ_CAt_RNSLcmKkbu-r9w)
-...
+`tailwind css v2.2.17 for compatibility with rails 6`
